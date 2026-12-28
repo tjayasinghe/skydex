@@ -5,7 +5,7 @@ title: "Independent check: the orbit holds, a lens is ruled out, and ultraviolet
 kind: follow-up
 author: "Tharindu Jayasinghe (@tjayasinghe)"
 date: 2026-12-28
-summary: "A separate fit with 269 ZTF and all 44 Pan-STARRS1 exposures gives a dark companion of 8.9 (5.7–15.4) solar masses, limit 4.0. Gaia's light curve rules out a lens. A weak near-UV source lies 4.6″ away; the far-UV shows nothing."
+summary: "A separate fit with 265 ZTF and all 44 Pan-STARRS1 exposures gives a dark companion of 8.9 (5.7–15.4) solar masses, limit 4.0. Gaia's light curve rules out a lens. A weak near-UV source lies 4.6″ away; the far-UV shows nothing."
 repo: "https://github.com/tjayasinghe/longarc/tree/ac1216c439666c8e82f7348d940b9202bd3ea961"
 evidence:
   - label: Companion mass
@@ -36,7 +36,7 @@ reproduce:
     - path: findings/followups/gaia-dr4-495715027840552192-dark-companion/code/independent-orbit-and-ultraviolet/gaia_transits.csv
       label: 214 Gaia DR4 transits, reduced
     - path: findings/followups/gaia-dr4-495715027840552192-dark-companion/code/independent-orbit-and-ultraviolet/ground_positions.csv
-      label: 44 Pan-STARRS1 and 269 ZTF positions
+      label: 44 Pan-STARRS1 and 265 ZTF positions
     - path: findings/followups/gaia-dr4-495715027840552192-dark-companion/code/independent-orbit-and-ultraviolet/gaia_brightness.csv
       label: Gaia G light of each transit
     - path: findings/followups/gaia-dr4-495715027840552192-dark-companion/code/independent-orbit-and-ultraviolet/galex_counts.csv
